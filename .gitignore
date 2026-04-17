@@ -1,0 +1,16 @@
+# model weights
+transformed_weights.pkl
+weights.pkl
+*.pkl
+*.pt
+*.pth
+*.npz
+
+# python
+__pycache__/
+*.pyc
+
+# ide / env
+.idea/
+venv/
+.venv/
